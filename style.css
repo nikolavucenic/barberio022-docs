@@ -1,0 +1,33 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --text: #121212;
+  --muted: #4f4f4f;
+  --line: #dcdcdc;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #1a1a1a; --text: #ececec; --muted: #c7c7c7; --line: #3a3a3a; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--muted);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 16px 20px 48px; }
+h1, h2, h3, strong { color: var(--text); }
+h1 { font-size: 1.6rem; line-height: 1.25; margin: 8px 0 12px; }
+h2 { font-size: 1.15rem; margin: 28px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+h3 { font-size: 1rem; margin: 18px 0 6px; }
+p { margin: 0 0 10px; }
+ul { margin: 0 0 12px; padding-left: 22px; }
+li { margin-bottom: 6px; }
+li > ul { margin: 6px 0 0; }
+strong { font-weight: 600; }
+a { color: var(--text); }
+nav.top { display: flex; justify-content: space-between; gap: 16px; font-size: 0.9rem; padding-bottom: 8px; }
+.links li { margin-bottom: 10px; }
+/* Opened from the app (?app=1): the app shows its own header and handles language. */
+body.in-app nav.top, body.in-app h1 { display: none; }
